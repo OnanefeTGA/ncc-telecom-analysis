@@ -25,9 +25,24 @@ Total GSM lines: 203.0M (Oct 2026), up 23.6M from Dec 2025 (179.4M).
 
 - `report/` the 11 page SCR report, with appendices (data quality log, result tables, definitions)
 - `data/cleaned/` cleaned CSVs: broadband, data usage (TB), generation share, internet by technology, internet by GSM operator
-- `data/raw/` raw extracts for subscribers and porting (incoming and outgoing); cleaned in SQL
+- `data/raw/` the original NCC extracts for the 8 tables used
 - `sql/NCC_dataset.sql` cleaning and the six investigations, with findings in the comments
 - `dashboard/dashboard.png` Power BI dashboard screenshot
+
+## Data cleaning
+
+| NCC table | Cleaned in |
+|---|---|
+| 4 Subscribers (GSM) | SQL |
+| 14 Porting incoming | SQL |
+| 15 Porting outgoing | SQL |
+| 7 Generation share | Excel (cleaned file in `data/cleaned/`) |
+| 8 Internet by technology | Excel |
+| 9 Internet (GSM) | Excel |
+| 13 Broadband | Excel |
+| 16 Data usage (TB) | Excel |
+
+SQL cleaning steps (in `sql/NCC_dataset.sql`): staged copies of the raw tables, converted periods to dates, and removed Visafone and Vitel (too little data) and the TOTAL rows (totals were recalculated). 2021 porting data is incomplete, so porting analysis starts from late 2021 with caution.
 
 ## Method notes
 
