@@ -4,6 +4,10 @@ A portfolio project on real data from the Nigerian Communications Commission (NC
 
 **Question:** how has the Nigerian mobile market changed, and what is driving it: market share, number porting, data use, network technology and internet conversion?
 
+## Dashboard
+
+![Power BI dashboard](dashboard/dashboard.png)
+
 ## Six investigations
 
 | # | Investigation | Headline finding |
@@ -22,8 +26,8 @@ Total GSM lines: 203.0M (Oct 2026), up 23.6M from Dec 2025 (179.4M).
 - `report/` the 11 page SCR report, with appendices (data quality log, result tables, definitions)
 - `data/cleaned/` cleaned CSVs: broadband, data usage (TB), generation share, internet by technology, internet by GSM operator
 - `data/raw/` raw extracts for subscribers and porting (incoming and outgoing); cleaned in SQL
-- `sql/` SQL scripts for cleaning and the six investigations
-- `dashboard/` Power BI dashboard screenshot
+- `sql/NCC_dataset.sql` cleaning and the six investigations, with findings in the comments
+- `dashboard/dashboard.png` Power BI dashboard screenshot
 
 ## Method notes
 
